@@ -1,0 +1,6 @@
+@LayersExample.WebAPI_HostAddress = http://localhost:5283
+
+GET {{LayersExample.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
